@@ -8,7 +8,7 @@
 
 TTML Editor 是面向 TTML 逐字歌词的在线工具与开放内容项目。无需安装，打开浏览器即可导入或新建歌词，完成逐字打轴、注音与翻译，并将成果贡献回歌词库。
 
-[开始使用 TTML Editor](https://rock-ttml.github.io/ttml-editor/) · [浏览 TTML 歌词库](https://github.com/rock-ttml/ttml-lyrics) · [打开在线工具](https://rock-ttml.github.io/ttml-editor/)
+[开始使用 TTML Editor](https://rock-ttml.github.io/ttml-editor/) · [浏览 TTML 歌词库](https://github.com/rock-ttml/ttml-lyrics)
 
 ---
 
@@ -23,7 +23,7 @@ TTML Editor 是面向 TTML 逐字歌词的在线工具与开放内容项目。�
 - **逐行翻译** — 对照原文与译文，边听边理解。
 - **一键贡献** — 编辑完成后，可将成果提交回歌词仓库。
 
-[在线体验](https://rock-ttml.github.io/ttml-editor/) · [源代码](https://github.com/rock-ttml/ttml-editor)
+[源代码](https://github.com/rock-ttml/ttml-editor)
 
 ### TTML Lyrics
 
@@ -48,8 +48,6 @@ TTML Editor 的 GitHub 登录服务组件，支持编辑成果的身份验证与
 ## 支持与反馈
 
 - 使用问题与功能建议：[提交 Issue](https://github.com/rock-ttml/ttml-editor/issues)
-- 歌词补充与修正：[TTML Lyrics](https://github.com/rock-ttml/ttml-lyrics)
-- 在线工具：[rock-ttml.github.io/ttml-editor](https://rock-ttml.github.io/ttml-editor/)
 
 ---
 
