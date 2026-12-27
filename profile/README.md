@@ -9,7 +9,7 @@
 [![工具仓库](https://img.shields.io/badge/%E5%B7%A5%E5%85%B7%E4%BB%93%E5%BA%93-ttml--editor-fa2c55?style=flat&labelColor=ffffff)](https://github.com/rock-ttml/ttml-editor)
 [![歌词仓库](https://img.shields.io/badge/%E6%AD%8C%E8%AF%8D%E4%BB%93%E5%BA%93-ttml--lyrics-fa2c55?style=flat&labelColor=ffffff)](https://github.com/rock-ttml/ttml-lyrics)
 
-<sub>📍 浙江诸暨 · 免安装 · 浏览器打开即用</sub>
+<sub>📍 浙江 · 免安装 · 浏览器打开即用</sub>
 
 </div>
 
@@ -53,6 +53,6 @@
 
 <img src="https://avatars.githubusercontent.com/u/295056647?s=200&v=4" width="44" alt="TTML LOGO" />
 
-<sub>TTML Editor · 浙江诸暨 · 让逐字歌词更好改、更好分享 🎧</sub>
+<sub>TTML Editor · 浙江 · 让逐字歌词更好改、更好分享 🎧</sub>
 
 </div>
