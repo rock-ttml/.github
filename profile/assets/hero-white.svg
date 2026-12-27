@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="TTML Editor — 在浏览器里写好每一句逐字歌词">
+  <defs>
+    <clipPath id="card"><rect x="2" y="2" width="1196" height="376" rx="30"/></clipPath>
+    <linearGradient id="logo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eff6ff"/><stop offset="1" stop-color="#dbeafe"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="380" fill="#ffffff"/>
+    <circle cx="1130" cy="-30" r="150" fill="#fff1f2"/>
+    <circle cx="1040" cy="330" r="90" fill="#fff1f2"/>
+    <rect y="362" width="1200" height="18" fill="#fa2c55"/>
+  </g>
+  <rect x="2" y="2" width="1196" height="376" rx="30" fill="none" stroke="#e5e7eb" stroke-width="3"/>
+  <!-- TTML LOGO -->
+  <g>
+    <rect x="84" y="78" width="196" height="196" rx="42" fill="url(#logo)" stroke="#bfdbfe" stroke-width="3"/>
+    <path d="M138 118 h58 l34 34 v82 a10 10 0 0 1 -10 10 h-82 a10 10 0 0 1 -10 -10 v-106 a10 10 0 0 1 10 -10 z" fill="#ffffff" stroke="#60a5fa" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M196 118 v34 h34" fill="none" stroke="#60a5fa" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="144" y="172" width="62" height="9" rx="4.5" fill="#93c5fd"/>
+    <rect x="144" y="192" width="46" height="9" rx="4.5" fill="#bfdbfe"/>
+    <text x="182" y="238" text-anchor="middle" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="27" font-weight="800" letter-spacing="2" fill="#1d4ed8">TTML</text>
+    <circle cx="248" cy="108" r="30" fill="#fa2c55"/>
+    <text x="248" y="121" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">♪</text>
+  </g>
+  <text x="330" y="138" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="66" font-weight="800" fill="#111827">TTML Editor</text>
+  <text x="333" y="190" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#374151">在浏览器里，写好每一句逐字歌词</text>
+  <text x="333" y="232" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="21" fill="#6b7280">免安装的 TTML 歌词工具 ＋ 社区共建的逐字歌词库</text>
+  <g font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <rect x="333" y="262" width="118" height="40" rx="20" fill="#fa2c55"/><text x="392" y="289">逐字打轴</text>
+    <rect x="465" y="262" width="92" height="40" rx="20" fill="#fa2c55"/><text x="511" y="289">注音</text>
+    <rect x="571" y="262" width="92" height="40" rx="20" fill="#fa2c55"/><text x="617" y="289">翻译</text>
+    <rect x="677" y="262" width="118" height="40" rx="20" fill="#fa2c55"/><text x="736" y="289">一键贡献</text>
+  </g>
+</svg>
