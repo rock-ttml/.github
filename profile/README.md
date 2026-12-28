@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/374151305?v=4" alt="TTML Editor Logo" width="120" />
+  <a href="https://rock-ttml.github.io/ttml-editor/"><img src="https://avatars.githubusercontent.com/u/374151305?v=4" alt="TTML Editor Logo" width="120" /></a>
 </p>
 
 # TTML Editor
