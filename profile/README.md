@@ -7,11 +7,11 @@
 <p align="center"><strong>在浏览器中编辑逐字歌词。</strong><br>注音 · 翻译 · 打轴 · 分享图 · 一键贡献 · AI 学习词库</p>
 
 <p align="center">
-  <a href="https://rock-ttml.github.io/ttml-editor/">在线使用</a> ·
-  <a href="https://github.com/rock-ttml/ttml-lyrics">歌词库</a> ·
-  <a href="https://github.com/rock-ttml/ttml-lexicon">词库</a> ·
-  <a href="https://rock-ttml.github.io/ttml-editor/notice.html">使用须知</a> ·
-  <a href="https://github.com/rock-ttml/ttml-editor/releases/latest">最新版 v4.0.0</a>
+  <a href="https://rock-ttml.github.io/ttml-editor/"><img src="https://raw.githubusercontent.com/rock-ttml/.github/main/assets/nav-online.svg" alt="在线使用" height="30" /></a>
+  <a href="https://github.com/rock-ttml/ttml-lyrics"><img src="https://raw.githubusercontent.com/rock-ttml/.github/main/assets/nav-lyrics.svg" alt="歌词库" height="30" /></a>
+  <a href="https://github.com/rock-ttml/ttml-lexicon"><img src="https://raw.githubusercontent.com/rock-ttml/.github/main/assets/nav-lexicon.svg" alt="词库" height="30" /></a>
+  <a href="https://rock-ttml.github.io/ttml-editor/notice.html"><img src="https://raw.githubusercontent.com/rock-ttml/.github/main/assets/nav-notice.svg" alt="使用须知" height="30" /></a>
+  <a href="https://github.com/rock-ttml/ttml-editor/releases/latest"><img src="https://raw.githubusercontent.com/rock-ttml/.github/main/assets/nav-release.svg" alt="最新版 v4.0.0" height="30" /></a>
 </p>
 
 无需安装，打开浏览器即可导入或新建歌词：逐字对齐时间轴，生成注音与翻译，选几行歌词做成分享图，完成后一键贡献回歌词库。
