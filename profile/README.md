@@ -10,11 +10,12 @@
   <a href="https://rock-ttml.github.io/ttml-editor/"><img src="https://raw.githubusercontent.com/rock-ttml/.github/main/assets/nav-online.svg" alt="在线使用" height="30" /></a>
   <a href="https://github.com/rock-ttml/ttml-lyrics"><img src="https://raw.githubusercontent.com/rock-ttml/.github/main/assets/nav-lyrics.svg" alt="歌词库" height="30" /></a>
   <a href="https://github.com/rock-ttml/ttml-lexicon"><img src="https://raw.githubusercontent.com/rock-ttml/.github/main/assets/nav-lexicon.svg" alt="词库" height="30" /></a>
+  <a href="https://modelscope.cn/studios/rockdev2003/ttml-editor"><img src="https://raw.githubusercontent.com/rock-ttml/.github/main/assets/nav-mirror.svg" alt="大陆镜像" height="30" /></a>
   <a href="https://rock-ttml.github.io/ttml-editor/notice.html"><img src="https://raw.githubusercontent.com/rock-ttml/.github/main/assets/nav-notice.svg" alt="使用须知" height="30" /></a>
   <a href="https://github.com/rock-ttml/ttml-editor/releases/latest"><img src="https://raw.githubusercontent.com/rock-ttml/.github/main/assets/nav-release.svg" alt="最新版 v4.0.0" height="30" /></a>
 </p>
 
-无需安装，打开浏览器即可导入或新建歌词：逐字对齐时间轴，生成注音与翻译，选几行歌词做成分享图，完成后一键贡献回歌词库。
+无需安装，打开浏览器即可导入或新建歌词：逐字对齐时间轴，生成注音与翻译，选几行歌词做成分享图，完成后一键贡献回歌词库。中国大陆免 VPN 可走[大陆镜像（魔搭）](https://modelscope.cn/studios/rockdev2003/ttml-editor)（手动上传版，可能晚于最新版）。
 
 ## 亮点
 
@@ -32,9 +33,9 @@
 
 | 项目 | 做什么 | 入口 |
 | --- | --- | --- |
-| **TTML Editor** | 浏览器端逐字歌词编辑器：打轴、注音、翻译、分享图、贡献 | [在线使用](https://rock-ttml.github.io/ttml-editor/) · [源代码](https://github.com/rock-ttml/ttml-editor) |
+| **TTML Editor** | 浏览器端逐字歌词编辑器：打轴、注音、翻译、分享图、贡献 | [在线使用](https://rock-ttml.github.io/ttml-editor/) · [大陆镜像（魔搭）](https://modelscope.cn/studios/rockdev2003/ttml-editor) · [源代码](https://github.com/rock-ttml/ttml-editor) |
 | **TTML Lyrics** | 社区共同维护的逐字歌词库，带注音与翻译，可预览、可下载 | [浏览歌词库](https://github.com/rock-ttml/ttml-lyrics) |
-| **TTML Lexicon** | AI 学习词库：中国方言 + 国际语言注音词库，每日抓包与自我升级 | [浏览词库](https://github.com/rock-ttml/ttml-lexicon) · [词库网页](https://rock-ttml.github.io/ttml-lexicon/) |
+| **TTML Lexicon** | AI 学习词库：中国方言 + 国际语言注音词库，每日抓包与自我升级 | [浏览词库](https://github.com/rock-ttml/ttml-lexicon) · [词库网页](https://rock-ttml.github.io/ttml-lexicon/) · [大陆镜像（魔搭）](https://modelscope.cn/studios/rockdev2003/ttml-lexicon) |
 | **TTML GitHub Login** | 登录服务组件，支撑一键贡献的身份验证与 PR 提交 | [查看仓库](https://github.com/rock-ttml/ttml-github-login) |
 
 ## 快速开始
