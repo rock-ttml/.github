@@ -4,11 +4,12 @@
 
 <h1 align="center">TTML Editor</h1>
 
-<p align="center"><strong>在浏览器中编辑逐字歌词。</strong><br>注音 · 翻译 · 打轴 · 分享图 · 一键贡献</p>
+<p align="center"><strong>在浏览器中编辑逐字歌词。</strong><br>注音 · 翻译 · 打轴 · 分享图 · 一键贡献 · AI 学习词库</p>
 
 <p align="center">
   <a href="https://rock-ttml.github.io/ttml-editor/">在线使用</a> ·
   <a href="https://github.com/rock-ttml/ttml-lyrics">歌词库</a> ·
+  <a href="https://github.com/rock-ttml/ttml-lexicon">词库</a> ·
   <a href="https://rock-ttml.github.io/ttml-editor/notice.html">使用须知</a> ·
   <a href="https://github.com/rock-ttml/ttml-editor/releases/latest">最新版 v4.0.0</a>
 </p>
@@ -23,7 +24,8 @@
 | **注音标注** | 本地词库优先、大模型只补缺字；日语、韩语、粤语、吴语等语言严格分开，不串拼音 |
 | **逐行翻译** | 整行语义理解，译文贴合歌词；背景译文去括号，紧贴背景歌词 |
 | **分享图** | 自选最多 10 行、10 种风格含 Apple Music 风与 Spotify 风，超 5 行自动长图上下渐隐 |
-| **一键贡献** | GitHub 登录后自动提 PR，人工审核通过后自动合并并发布到歌词库发行版 |
+| **一键贡献** | GitHub 登录后自动提 PR，人工审核通过后自动合并并发布到歌词库发行版，注音词条自动同步词库 |
+| **AI 学习词库** | 中国方言与国际语言注音词库，每日自动抓包、自我升级，越用越准 |
 | **单文件运行** | 原生 JavaScript、零框架，下载一个 HTML 也能离线打开编辑 |
 
 ## 产品
@@ -32,6 +34,7 @@
 | --- | --- | --- |
 | **TTML Editor** | 浏览器端逐字歌词编辑器：打轴、注音、翻译、分享图、贡献 | [在线使用](https://rock-ttml.github.io/ttml-editor/) · [源代码](https://github.com/rock-ttml/ttml-editor) |
 | **TTML Lyrics** | 社区共同维护的逐字歌词库，带注音与翻译，可预览、可下载 | [浏览歌词库](https://github.com/rock-ttml/ttml-lyrics) |
+| **TTML Lexicon** | AI 学习词库：中国方言 + 国际语言注音词库，每日抓包与自我升级 | [浏览词库](https://github.com/rock-ttml/ttml-lexicon) · [词库网页](https://rock-ttml.github.io/ttml-lexicon/) |
 | **TTML GitHub Login** | 登录服务组件，支撑一键贡献的身份验证与 PR 提交 | [查看仓库](https://github.com/rock-ttml/ttml-github-login) |
 
 ## 快速开始
@@ -55,7 +58,7 @@
 编辑器本体是零框架单文件，载入、生成、打轴、导出全在本机完成：
 
 ```js
-const APP_VERSION = "v4.0.0";   // 版号单一常量，页脚自动渲染
+const APP_VERSION = "v4.0.0A 预览版";   // 版号单一常量，页脚自动渲染
 loadSong(file);                 // 元数据 + 内嵌 TTML 自动识别载入
 await generateRomanization();   // 本地词库优先，大模型只补缺字
 await generateTranslation();    // 整行语义翻译，残留外文复检
@@ -66,7 +69,8 @@ exportTTML();                   // 逐 span 对齐导出，或一键贡献提 PR
 
 - 使用问题与功能建议：[提交 Issue](https://github.com/rock-ttml/ttml-editor/issues)
 - 歌词补充与修正：直接在工具里一键贡献，或到 [TTML Lyrics](https://github.com/rock-ttml/ttml-lyrics) 提 PR
-- 编辑器与歌词库以 AGPL-3.0 开源
+- 编辑器、歌词库与词库以 AGPL-3.0 开源
+- 词条纠错与补充：到 [TTML Lexicon](https://github.com/rock-ttml/ttml-lexicon) 提 Issue，或贡献歌词时自动同步
 
 ---
 
