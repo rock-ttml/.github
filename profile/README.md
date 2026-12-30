@@ -10,6 +10,7 @@
   <a href="https://rock-ttml.github.io/ttml-editor/"><img src="https://raw.githubusercontent.com/rock-ttml/.github/main/assets/nav-online.svg" alt="在线使用" height="30" /></a>
   <a href="https://github.com/rock-ttml/ttml-lyrics"><img src="https://raw.githubusercontent.com/rock-ttml/.github/main/assets/nav-lyrics.svg" alt="歌词库" height="30" /></a>
   <a href="https://github.com/rock-ttml/ttml-lexicon"><img src="https://raw.githubusercontent.com/rock-ttml/.github/main/assets/nav-lexicon.svg" alt="词库" height="30" /></a>
+  <a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="https://raw.githubusercontent.com/rock-ttml/.github/main/assets/nav-lexicon-web.svg" alt="词库网页" height="30" /></a>
   <a href="https://modelscope.cn/studios/rockdev2003/ttml-editor"><img src="https://raw.githubusercontent.com/rock-ttml/.github/main/assets/nav-mirror.svg" alt="大陆镜像" height="30" /></a>
   <a href="https://rock-ttml.github.io/ttml-editor/notice.html"><img src="https://raw.githubusercontent.com/rock-ttml/.github/main/assets/nav-notice.svg" alt="使用须知" height="30" /></a>
   <a href="https://github.com/rock-ttml/ttml-editor/releases/latest"><img src="https://raw.githubusercontent.com/rock-ttml/.github/main/assets/nav-release.svg" alt="最新版 v4.0.0" height="30" /></a>
