@@ -12,11 +12,12 @@
   <a href="https://github.com/rock-ttml/ttml-lexicon"><img src="https://raw.githubusercontent.com/rock-ttml/.github/main/assets/nav-lexicon.svg" alt="词库" height="30" /></a>
   <a href="https://rock-ttml.github.io/ttml-lexicon/"><img src="https://raw.githubusercontent.com/rock-ttml/.github/main/assets/nav-lexicon-web.svg" alt="词库网页" height="30" /></a>
   <a href="https://modelscope.cn/studios/rockdev2003/ttml-editor"><img src="https://raw.githubusercontent.com/rock-ttml/.github/main/assets/nav-mirror.svg" alt="大陆镜像" height="30" /></a>
+  <a href="https://ttml-editor-e07.pages.dev"><img src="https://raw.githubusercontent.com/rock-ttml/.github/main/assets/nav-cloudflare.svg" alt="Cloudflare 海外入口" title="Cloudflare 海外入口，大陆直连不保证" height="30" /></a>
   <a href="https://rock-ttml.github.io/ttml-editor/notice.html"><img src="https://raw.githubusercontent.com/rock-ttml/.github/main/assets/nav-notice.svg" alt="使用须知" height="30" /></a>
   <a href="https://github.com/rock-ttml/ttml-editor/releases/latest"><img src="https://raw.githubusercontent.com/rock-ttml/.github/main/assets/nav-release.svg" alt="最新版 v4.0.0" height="30" /></a>
 </p>
 
-无需安装，打开即用。大陆免 VPN 可走[大陆镜像（魔搭）](https://modelscope.cn/studios/rockdev2003/ttml-editor)（手动上传版，可能晚于最新版）。
+无需安装，打开即用。大陆免 VPN 可走[大陆镜像（魔搭）](https://modelscope.cn/studios/rockdev2003/ttml-editor)（手动上传版，可能晚于最新版）；[Cloudflare 入口](https://ttml-editor-e07.pages.dev)为海外入口，大陆直连不保证。
 
 ## 功能
 
@@ -32,9 +33,9 @@
 
 | 项目 | 入口 |
 | --- | --- |
-| **TTML Editor** 逐字歌词编辑器 | [在线使用](https://rock-ttml.github.io/ttml-editor/) · [大陆镜像](https://modelscope.cn/studios/rockdev2003/ttml-editor) · [源代码](https://github.com/rock-ttml/ttml-editor) |
+| **TTML Editor** 逐字歌词编辑器 | [在线使用](https://rock-ttml.github.io/ttml-editor/) · [大陆镜像](https://modelscope.cn/studios/rockdev2003/ttml-editor) · [Cloudflare](https://ttml-editor-e07.pages.dev)（海外） · [源代码](https://github.com/rock-ttml/ttml-editor) |
 | **TTML Lyrics** 社区逐字歌词库 | [浏览歌词库](https://github.com/rock-ttml/ttml-lyrics) |
-| **TTML Lexicon** AI 学习词库 | [浏览词库](https://github.com/rock-ttml/ttml-lexicon) · [词库网页](https://rock-ttml.github.io/ttml-lexicon/) · [大陆镜像](https://modelscope.cn/studios/rockdev2003/ttml-lexicon) |
+| **TTML Lexicon** AI 学习词库 | [浏览词库](https://github.com/rock-ttml/ttml-lexicon) · [词库网页](https://rock-ttml.github.io/ttml-lexicon/) · [大陆镜像](https://modelscope.cn/studios/rockdev2003/ttml-lexicon) · [Cloudflare](https://ttml-lexicon.pages.dev)（海外） |
 | **TTML GitHub Login** 登录服务 | [查看仓库](https://github.com/rock-ttml/ttml-github-login) |
 
 ## 快速开始
