@@ -17,7 +17,7 @@
   <a href="https://github.com/rock-ttml/ttml-editor/releases/latest"><img src="https://raw.githubusercontent.com/rock-ttml/.github/main/assets/nav-release.svg" alt="最新版 v4.0.0" height="30" /></a>
 </p>
 
-无需安装，打开即用。大陆免 VPN 可走[大陆镜像（魔搭）](https://modelscope.cn/studios/rockdev2003/ttml-editor)（手动上传版，可能晚于最新版）；[Cloudflare 入口](https://ttml-editor-e07.pages.dev)为海外入口，大陆直连不保证。
+无需安装，打开即用。大陆可走[大陆镜像（魔搭）](https://modelscope.cn/studios/rockdev2003/ttml-editor)（手动上传版，可能晚于最新版）；[Cloudflare 入口](https://ttml-editor-e07.pages.dev)为海外入口，大陆直连不保证。
 
 ## 功能
 
